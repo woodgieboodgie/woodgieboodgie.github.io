@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
 
+<html lang="en">
 <head>
-    <title>FAQ</title>
-    <style>
+<title>FAQ</title>
+<style>
         body{
             background-color: rgb(255, 255, 255);
         }
@@ -43,51 +43,16 @@
             display: block;
         }
     </style>
-</head>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><link href="assets/modern/site.css" rel="stylesheet"/></head>
+<body class="standalone-faq">
+<h2 style="color:black; text-align:center">FAQs for Remote Blaster</h2>
+<div class="layout">
+<details><summary>Does the remote blaster need line of sight to the devices it will control?</summary><p>Yes. The remote blaster will need line of sight to the infrared receiver of the device you are trying to control.</p></details>
+<details><summary>What power source does the repeater use?</summary><p>The repeater will need 5v from a USB transformer.
+                    This is required and not negotiable.
 
-<body>
-    <h2 style="color:black; text-align:center">FAQs for Remote Blaster</h2>
-    <div class="layout">
-        <div class="accordion">
-            <div class="accordion__question">
-                <p>Does the remote blaster need line of site to the devices it will control?</p>
+                   </p></details>
+</div>
 
-            </div>
-            <div class="accordion__answer">
-                <p>Yes. The remote blaster will need line of site to the infra red receiver of the device you are trying to control.</p>
-
-            </div>
-        </div>
-        <div class="accordion">
-            <div class="accordion__question">
-                <p>What power source does the repeater use?</p>
-
-            </div>
-            <div class="accordion__answer">
-                <p>
-                    The repeater will need 5v from a USB transformer.
-                    Tjis is required and not negotiable.
-
-                    Dont
-                </p>
-
-            </div>
-        </div>
-    </div>
-
-    <script>
-        let answers=document.querySelectorAll(".accordion");
-        answers.forEach((event)=>{
-            event.addEventListener('click',()=>{
-                if(event.classList.contains("active")){
-                    event.classList.remove("active");
-                }
-                else{
-                    event.classList.add("active");
-                }
-            })
-        })
-    </script>
 </body>
-
 </html>

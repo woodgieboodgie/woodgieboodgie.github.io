@@ -1,0 +1,6 @@
+HOUSE-MATE WEBSITE REDESIGN
+Open index.html locally or deploy to a staging host. Keep the original ZIP as backup.
+45 full pages restyled, 2 standalone FAQ pages restyled, 1 redirect retained.
+New shared stylesheet, navigation script and SVG brand mark in assets/modern.
+Original URLs, legacy assets, metadata and Shoprocket embed retained. Copy editing is selective; technical, legal and testimonial content should be reviewed by the owner. No new checkout or contact form was created. Existing email and phone links retained.
+Before publishing: test Shoprocket checkout, embedded videos, analytics, contact links, mobile navigation and all important pages on staging. Historical page variants are retained; review whether to remove or redirect them. Existing third-party analytics and tracking remain and should be reviewed for consent/privacy requirements. No live deployment performed.
