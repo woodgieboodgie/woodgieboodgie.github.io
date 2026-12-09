@@ -1,5 +1,4 @@
-User-agent: * 
-Disallow: 
+User-agent: *
+Disallow:
 
-Sitemap: http://house-mate.com.au/sitemap.xml
 Sitemap: https://house-mate.com.au/sitemap.xml
